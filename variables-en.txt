@@ -1,0 +1,67 @@
+0 - Lab Frame
+1 - COM Frame
+
+     Variable     |                            Description                               |   Type   |          Contained in Module
+------------------+----------------------------------------------------------------------+----------+--------------------------------------
+t0, f0            | polar (theta) and azimuthal (phi) angles in the Lab Frame            |   r(8)   |
+t1, f1            | polar (theta) and azimuthal (phi) angles in the COM Frame            |   r(8)   |
+cos_t0, cos_f0    | cosines of theta & phi in the Lab Frame                              |   r(8)   |
+sin_t0, sin_f0    | sines of theta & phi in the Lab Frame                                |   r(8)   |
+cos_t1, cos_f1    | cosines of theta & phi in the COM Frame                              |   r(8)   |
+sin_t1, sin_f1    | sines of theta & phi in the COM Frame                                |   r(8)   |
+wx0, wy0, wz0     | direction cosines in the Lab Frame                                   |   r(8)   |
+wx1, wy1, wz1     | direction cosines in the COM Frame                                   |   r(8)   |
+------------------+----------------------------------------------------------------------+----------+
+x0, y0, z0        | initial coordinates                                                  |   r(8)   |
+xc, yc, zc        | sphere center coordinates                                            |   r(8)   |
+------------------+----------------------------------------------------------------------+----------+
+cff               | coefficient for determining dis_cel_bou                              |   r(8)   |
+cyc               | cycle                                                                |   i(4)   |
+dis_cel_bou       | distance from particle position to cell boundary                     |   r(8)   |
+dis_det_bou       | distance from particle position to detector boundary                 |   r(8)   |
+dr_d              | delta radius of detector                                             |   r(8)   |
+dr_s              | delta radius of sphere                                               |   r(8)   |
+dscr_cel          | discriminant for determining dis_cel_bou                             |   r(8)   |
+dscr_det          | discriminant for determining dis_det_bou                             |   r(8)   |
+eng_el            | reduction of energy in elastic interaction                           |   i(4)   |
+eng_h             | reduction of energy in hydrogen                                      |   i(4)   |
+eng_in            | reduction of energy in inelastic interaction                         |   i(4)   |
+file_data         | file name of interaction data                                        |   cha    |
+file_mu_el        | file name of cosine data for elastic interaction                     |   cha    |
+flux(51, 3)       | flux                                                                 |   r(8)   |
+flx_cyc           | flux in each cycle                                                   |   r(8)   |
+flx_m             | mean flux                                                            |   r(8)   |
+gamma             | copy of random number                                                |   r(4)   |
+grp               | energy group                                                         |   i(4)   |
+grp0              | initial energy group used for determination                          |   i(4)   |
+his               | history                                                              |   i(4)   |
+i                 | loop parameter                                                       |   i(4)   |
+lam               | mean free path (lambda)                                              |   r(8)   |
+mu_el(51, 6, 5)   | scattering angle cosine in elastic interaction                       |   r(8)   |
+mu_h              | scattering angle cosine of interaction in hydrogen                   |   r(8)   |
+mu_in(51, 52)     | scattering angle cosine of inelastic interaction                     |   r(8)   |
+n_cyc             | number of cycles                                                     |   i(4)   |
+n_grp             | number of groups                                                     |   i(4)   |
+n_his             | number of histories                                                  |   i(4)   |
+p_el(51)          | probability of elastic interaction                                   |   r(8)   |
+p_eng_el(51, 6)   | probability of energy reduction in elastic interaction               |   r(8)   |
+p_eng_h(51, 52)   | probability of energy reduction in hydrogen                          |   r(8)   |
+p_h(51)           | probability of interaction with hydrogen                             |   r(8)   |
+p_in(51)          | probability of inelastic interaction                                 |   r(8)   |
+p_mu_el(51, 6, 5) | probability distribution of the cosine for elastic interaction       |   r(8)   |
+p_mu_in(51, 52)   | probability distribution of the cosine for inelastic interaction     |   r(8)   |
+p_mul(51)         | probability of neutron multiplication (e.g. from n2n, n3n, n4n)      |   r(8)   |
+p_su(51)          | survival probability                                                 |   r(8)   |
+p_su_h(51)        | survival probability in hydrogen                                     |   r(8)   |
+pat_len(3)        | path length                                                          |   r(8)   |
+pi                | pi                                                                   |   r(8)   |
+r_inn_det         | inner radius of detector                                             |   r(8)   |
+r_sph             | sphere radius                                                        |   r(8)   |
+rnd               | random number                                                        |   r(4)   |
+sec_sol           | second solution for distance to detector                             |   r(8)   |
+sig_t(51)         | total cross section (Σt)                                             |   r(8)   |
+st_dev            | standard deviation                                                   |   r(8)   |
+sum               | sum of array elements                                                |   r(8)   |
+th_det            | detector thickness                                                   |   r(8)   |
+vol_cel(3)        | volume of cell                                                       |   r(8)   |
+wgt               | particle statistical weight                                          |   r(8)   |

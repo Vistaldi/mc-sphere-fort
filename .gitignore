@@ -1,0 +1,20 @@
+# Compiled objects and modules
+*.o
+*.mod
+
+# Executables
+mc-sphere-fort
+mc_sphere_fort
+a.out
+
+# Generated output files
+output.txt
+
+# Backup / temporary files
+*~
+*.bak
+*.tmp
+
+# OS-specific
+.DS_Store
+Thumbs.db
